@@ -1,0 +1,9 @@
+geopy
+folium
+requests
+pandas
+scikit-learn
+flask
+streamlit
+googlemaps
+pytest
