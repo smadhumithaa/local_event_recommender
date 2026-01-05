@@ -10,7 +10,7 @@ def render_user_view():
     st.write(f"**Username:** {user.username}")
     st.write(f"**Email:** {user.email}")
     
-    tab1, tab2 = st.tabs(["My Interests", "Favorites"])
+    tab1, tab2, tab3 = st.tabs(["My Interests", "Favorites", "Social"])
     
     pm = PreferenceManager()
     fm = FeedbackManager()
@@ -53,3 +53,9 @@ def render_user_view():
                         st.rerun()
         else:
             st.write("No favorites yet.")
+
+    with tab3:
+        st.subheader("My Connections")
+        st.info("Social graph features coming soon! (Mockup)")
+        st.write("**Friends:** 0")
+        st.button("Find Friends")

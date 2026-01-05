@@ -55,6 +55,12 @@ def render_details_view():
     fm = FeedbackManager()
     user_id = st.session_state['user_id']
     
+    # Analytics / Social Proof
+    from src.analytics.analytics_manager import AnalyticsManager
+    am = AnalyticsManager()
+    stats = am.get_event_stats(event.id)
+    st.info(f"🔥 Popularity: {stats['views']} views")
+
     col_act1, col_act2, col_act3 = st.columns(3)
     
     with col_act1:
