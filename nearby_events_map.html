@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7b963d56f82de3bd4bb694dff7439ff6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7b963d56f82de3bd4bb694dff7439ff6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7b963d56f82de3bd4bb694dff7439ff6 = L.map(
+                "map_7b963d56f82de3bd4bb694dff7439ff6",
+                {
+                    center: [-30.561762, -177.925217],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_4585cb45c5a40cd0d779ab21bcc9acc8 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4585cb45c5a40cd0d779ab21bcc9acc8.addTo(map_7b963d56f82de3bd4bb694dff7439ff6);
+        
+    
+            var marker_fd3a1060d6ddba66ec223782a09504e8 = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(map_7b963d56f82de3bd4bb694dff7439ff6);
+        
+    
+            var icon_808d0cbff396cdba4c2e67a7a96358c7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "user",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1362aa8d1404cfb3022aaa92e5082c51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_901a046dd594dde963eb9001fcced157 = $(`<div id="html_901a046dd594dde963eb9001fcced157" style="width: 100.0%; height: 100.0%;">You are here</div>`)[0];
+                popup_1362aa8d1404cfb3022aaa92e5082c51.setContent(html_901a046dd594dde963eb9001fcced157);
+            
+        
+
+        marker_fd3a1060d6ddba66ec223782a09504e8.bindPopup(popup_1362aa8d1404cfb3022aaa92e5082c51)
+        ;
+
+        
+    
+    
+                marker_fd3a1060d6ddba66ec223782a09504e8.setIcon(icon_808d0cbff396cdba4c2e67a7a96358c7);
+            
+    
+            var marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_3ed3157d08051cbcd9a0eaa81cb55d32 = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_fe11ab92f0a593161a2d9f0acf61f45a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_11318532b97258ceed2731da27ddae4d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4657b202865e3797b8e3c530e79ec29f = $(`<div id="html_4657b202865e3797b8e3c530e79ec29f" style="width: 100.0%; height: 100.0%;">         <b>Digitized maximized utilization</b><br>         <i>Arts</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-27 14:08<br>         Price: $105.68         </div>`)[0];
+                popup_11318532b97258ceed2731da27ddae4d.setContent(html_4657b202865e3797b8e3c530e79ec29f);
+            
+        
+
+        marker_3ed3157d08051cbcd9a0eaa81cb55d32.bindPopup(popup_11318532b97258ceed2731da27ddae4d)
+        ;
+
+        
+    
+    
+            marker_3ed3157d08051cbcd9a0eaa81cb55d32.bindTooltip(
+                `<div>
+                     Digitized maximized utilization
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3ed3157d08051cbcd9a0eaa81cb55d32.setIcon(icon_fe11ab92f0a593161a2d9f0acf61f45a);
+            
+    
+            var marker_2dd67c0c75f03daa13da04b651e92000 = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_95dca627c9fc23c6f9f337a3d8454788 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82eec16b5675ad0cb709853b8541f79c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a1e5770eed20bcb2270d780204950b89 = $(`<div id="html_a1e5770eed20bcb2270d780204950b89" style="width: 100.0%; height: 100.0%;">         <b>Robust exuding open system</b><br>         <i>Workshops</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-26 02:37<br>         Price: $24.76         </div>`)[0];
+                popup_82eec16b5675ad0cb709853b8541f79c.setContent(html_a1e5770eed20bcb2270d780204950b89);
+            
+        
+
+        marker_2dd67c0c75f03daa13da04b651e92000.bindPopup(popup_82eec16b5675ad0cb709853b8541f79c)
+        ;
+
+        
+    
+    
+            marker_2dd67c0c75f03daa13da04b651e92000.bindTooltip(
+                `<div>
+                     Robust exuding open system
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2dd67c0c75f03daa13da04b651e92000.setIcon(icon_95dca627c9fc23c6f9f337a3d8454788);
+            
+    
+            var marker_a0e23b2f3cb5b920414c1baa2e535881 = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_4d4c2ac67ef3c5891d23d3c8e1003514 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a76fe10ac9d5433b11c05bbb57421c22 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_75d60e68ac63b747982821e2f0cef34c = $(`<div id="html_75d60e68ac63b747982821e2f0cef34c" style="width: 100.0%; height: 100.0%;">         <b>Seamless scalable database</b><br>         <i>Music</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-17 00:24<br>         Price: $135.98         </div>`)[0];
+                popup_a76fe10ac9d5433b11c05bbb57421c22.setContent(html_75d60e68ac63b747982821e2f0cef34c);
+            
+        
+
+        marker_a0e23b2f3cb5b920414c1baa2e535881.bindPopup(popup_a76fe10ac9d5433b11c05bbb57421c22)
+        ;
+
+        
+    
+    
+            marker_a0e23b2f3cb5b920414c1baa2e535881.bindTooltip(
+                `<div>
+                     Seamless scalable database
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a0e23b2f3cb5b920414c1baa2e535881.setIcon(icon_4d4c2ac67ef3c5891d23d3c8e1003514);
+            
+    
+            var marker_0942561f923e7da6618673d2534dd528 = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_99c9dadde7b367cec19c7ecf78781b40 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c0e08490800db11656f73373c7cf8fc3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_73f3c503db0ad5d80ae441a19bc94f39 = $(`<div id="html_73f3c503db0ad5d80ae441a19bc94f39" style="width: 100.0%; height: 100.0%;">         <b>Cloned impactful customer loyalty</b><br>         <i>Music</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-09 14:07<br>         Price: $59.67         </div>`)[0];
+                popup_c0e08490800db11656f73373c7cf8fc3.setContent(html_73f3c503db0ad5d80ae441a19bc94f39);
+            
+        
+
+        marker_0942561f923e7da6618673d2534dd528.bindPopup(popup_c0e08490800db11656f73373c7cf8fc3)
+        ;
+
+        
+    
+    
+            marker_0942561f923e7da6618673d2534dd528.bindTooltip(
+                `<div>
+                     Cloned impactful customer loyalty
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0942561f923e7da6618673d2534dd528.setIcon(icon_99c9dadde7b367cec19c7ecf78781b40);
+            
+    
+            var marker_5bf242b4b9bd1e7b55b37ba2443d283c = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_a3187eaee841434e327b4f1e1c0af6f9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a5eb208682a21543ae7edf7532a66018 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8694520beff28424e90c3884655619bf = $(`<div id="html_8694520beff28424e90c3884655619bf" style="width: 100.0%; height: 100.0%;">         <b>Networked holistic leverage</b><br>         <i>Networking</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-17 07:02<br>         Price: $195.32         </div>`)[0];
+                popup_a5eb208682a21543ae7edf7532a66018.setContent(html_8694520beff28424e90c3884655619bf);
+            
+        
+
+        marker_5bf242b4b9bd1e7b55b37ba2443d283c.bindPopup(popup_a5eb208682a21543ae7edf7532a66018)
+        ;
+
+        
+    
+    
+            marker_5bf242b4b9bd1e7b55b37ba2443d283c.bindTooltip(
+                `<div>
+                     Networked holistic leverage
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5bf242b4b9bd1e7b55b37ba2443d283c.setIcon(icon_a3187eaee841434e327b4f1e1c0af6f9);
+            
+    
+            var marker_e57273ab46b1cd08132727fc2102eb8a = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_bacacebe1ed675e0db1cc7405ac1e8cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4486edc0fd09ce18068ecbd05ed647e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_964f49fb77eb0f5505688715554cd89f = $(`<div id="html_964f49fb77eb0f5505688715554cd89f" style="width: 100.0%; height: 100.0%;">         <b>Implemented tertiary groupware</b><br>         <i>Sports</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-10 15:51<br>         Price: $164.46         </div>`)[0];
+                popup_4486edc0fd09ce18068ecbd05ed647e5.setContent(html_964f49fb77eb0f5505688715554cd89f);
+            
+        
+
+        marker_e57273ab46b1cd08132727fc2102eb8a.bindPopup(popup_4486edc0fd09ce18068ecbd05ed647e5)
+        ;
+
+        
+    
+    
+            marker_e57273ab46b1cd08132727fc2102eb8a.bindTooltip(
+                `<div>
+                     Implemented tertiary groupware
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e57273ab46b1cd08132727fc2102eb8a.setIcon(icon_bacacebe1ed675e0db1cc7405ac1e8cb);
+            
+    
+            var marker_5bb73f3f2c9a2efbb540e5befa613148 = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_bb60b74fa2aa12daa8d682767ae5060e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_87925326f696837e2531eb0b8143933a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6142d67578bd3342d90a191c83cd721c = $(`<div id="html_6142d67578bd3342d90a191c83cd721c" style="width: 100.0%; height: 100.0%;">         <b>Profit-focused tangible help-desk</b><br>         <i>Networking</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-15 00:21<br>         Price: $123.55         </div>`)[0];
+                popup_87925326f696837e2531eb0b8143933a.setContent(html_6142d67578bd3342d90a191c83cd721c);
+            
+        
+
+        marker_5bb73f3f2c9a2efbb540e5befa613148.bindPopup(popup_87925326f696837e2531eb0b8143933a)
+        ;
+
+        
+    
+    
+            marker_5bb73f3f2c9a2efbb540e5befa613148.bindTooltip(
+                `<div>
+                     Profit-focused tangible help-desk
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5bb73f3f2c9a2efbb540e5befa613148.setIcon(icon_bb60b74fa2aa12daa8d682767ae5060e);
+            
+    
+            var marker_6655d778e09e6da6adaf4fef75981ab4 = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_2c3ca431a50636da5d49c20d7f309e91 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3a2479fe6a2c872215cffdf678ab0655 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_74861b202f288a789c9ee12aeedb09ab = $(`<div id="html_74861b202f288a789c9ee12aeedb09ab" style="width: 100.0%; height: 100.0%;">         <b>Self-enabling incremental instruction set</b><br>         <i>Music</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-25 04:18<br>         Price: $14.76         </div>`)[0];
+                popup_3a2479fe6a2c872215cffdf678ab0655.setContent(html_74861b202f288a789c9ee12aeedb09ab);
+            
+        
+
+        marker_6655d778e09e6da6adaf4fef75981ab4.bindPopup(popup_3a2479fe6a2c872215cffdf678ab0655)
+        ;
+
+        
+    
+    
+            marker_6655d778e09e6da6adaf4fef75981ab4.bindTooltip(
+                `<div>
+                     Self-enabling incremental instruction set
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6655d778e09e6da6adaf4fef75981ab4.setIcon(icon_2c3ca431a50636da5d49c20d7f309e91);
+            
+    
+            var marker_b5c7fed76c84819f5f3b1cd9d221079e = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_9b1a2212de4a02d5f695b62b475ec77a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_159c0accb833a4c40bc9ea4507c10c95 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e2117722e6bc8476633c3b4c1a36abb1 = $(`<div id="html_e2117722e6bc8476633c3b4c1a36abb1" style="width: 100.0%; height: 100.0%;">         <b>Configurable well-modulated superstructure</b><br>         <i>Entertainment</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-18 21:17<br>         Price: $198.83         </div>`)[0];
+                popup_159c0accb833a4c40bc9ea4507c10c95.setContent(html_e2117722e6bc8476633c3b4c1a36abb1);
+            
+        
+
+        marker_b5c7fed76c84819f5f3b1cd9d221079e.bindPopup(popup_159c0accb833a4c40bc9ea4507c10c95)
+        ;
+
+        
+    
+    
+            marker_b5c7fed76c84819f5f3b1cd9d221079e.bindTooltip(
+                `<div>
+                     Configurable well-modulated superstructure
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b5c7fed76c84819f5f3b1cd9d221079e.setIcon(icon_9b1a2212de4a02d5f695b62b475ec77a);
+            
+    
+            var marker_b781256c5538ae462cbc5db31f213acb = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_63ba7ca85163a1a64570f5f4ba43c6fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dc85feb2e18df44edbc795c217a2dfd5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2ec7c1419cf9f8931dd831852b2e8791 = $(`<div id="html_2ec7c1419cf9f8931dd831852b2e8791" style="width: 100.0%; height: 100.0%;">         <b>User-friendly tertiary core</b><br>         <i>Networking</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-10 23:12<br>         Price: $6.42         </div>`)[0];
+                popup_dc85feb2e18df44edbc795c217a2dfd5.setContent(html_2ec7c1419cf9f8931dd831852b2e8791);
+            
+        
+
+        marker_b781256c5538ae462cbc5db31f213acb.bindPopup(popup_dc85feb2e18df44edbc795c217a2dfd5)
+        ;
+
+        
+    
+    
+            marker_b781256c5538ae462cbc5db31f213acb.bindTooltip(
+                `<div>
+                     User-friendly tertiary core
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b781256c5538ae462cbc5db31f213acb.setIcon(icon_63ba7ca85163a1a64570f5f4ba43c6fc);
+            
+    
+            var marker_4558e29b1138746e18e51f0bf13ab2eb = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_e1ef9d89869a27a89ce81bff1634c427 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_efd24cb115f5188e775c20a7e9aa6b6b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_678790f05a182046b0bd9dbbc5596198 = $(`<div id="html_678790f05a182046b0bd9dbbc5596198" style="width: 100.0%; height: 100.0%;">         <b>Upgradable asynchronous synergy</b><br>         <i>Sports</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-15 12:09<br>         Price: $139.84         </div>`)[0];
+                popup_efd24cb115f5188e775c20a7e9aa6b6b.setContent(html_678790f05a182046b0bd9dbbc5596198);
+            
+        
+
+        marker_4558e29b1138746e18e51f0bf13ab2eb.bindPopup(popup_efd24cb115f5188e775c20a7e9aa6b6b)
+        ;
+
+        
+    
+    
+            marker_4558e29b1138746e18e51f0bf13ab2eb.bindTooltip(
+                `<div>
+                     Upgradable asynchronous synergy
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4558e29b1138746e18e51f0bf13ab2eb.setIcon(icon_e1ef9d89869a27a89ce81bff1634c427);
+            
+    
+            var marker_44ba10298bec07a9e38033df600bbcd6 = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_1c454384a3d9cbdb8cd93519b0daf20c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c305e59478ad8071227d58ec86e461b0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_76ebe916e630a4526d325bfefc406d13 = $(`<div id="html_76ebe916e630a4526d325bfefc406d13" style="width: 100.0%; height: 100.0%;">         <b>Synchronized methodical conglomeration</b><br>         <i>Arts</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-02-01 02:52<br>         Price: $133.37         </div>`)[0];
+                popup_c305e59478ad8071227d58ec86e461b0.setContent(html_76ebe916e630a4526d325bfefc406d13);
+            
+        
+
+        marker_44ba10298bec07a9e38033df600bbcd6.bindPopup(popup_c305e59478ad8071227d58ec86e461b0)
+        ;
+
+        
+    
+    
+            marker_44ba10298bec07a9e38033df600bbcd6.bindTooltip(
+                `<div>
+                     Synchronized methodical conglomeration
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_44ba10298bec07a9e38033df600bbcd6.setIcon(icon_1c454384a3d9cbdb8cd93519b0daf20c);
+            
+    
+            var marker_1c57af26ce5c855c807309f3558ebd61 = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_7386f9e7c5b27c656346e09f94ea3214 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_67fc4fef8b70c1fd00431c8880090f86 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0a2607c53f4f1112d8e0a40620bf7773 = $(`<div id="html_0a2607c53f4f1112d8e0a40620bf7773" style="width: 100.0%; height: 100.0%;">         <b>Open-source content-based system engine</b><br>         <i>Entertainment</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-24 10:22<br>         Price: $84.31         </div>`)[0];
+                popup_67fc4fef8b70c1fd00431c8880090f86.setContent(html_0a2607c53f4f1112d8e0a40620bf7773);
+            
+        
+
+        marker_1c57af26ce5c855c807309f3558ebd61.bindPopup(popup_67fc4fef8b70c1fd00431c8880090f86)
+        ;
+
+        
+    
+    
+            marker_1c57af26ce5c855c807309f3558ebd61.bindTooltip(
+                `<div>
+                     Open-source content-based system engine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1c57af26ce5c855c807309f3558ebd61.setIcon(icon_7386f9e7c5b27c656346e09f94ea3214);
+            
+    
+            var marker_fb310bda82570dd830062eacce6547a1 = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_46db6171091d9069c2c1a814891e3956 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b3894990bb8fde300b4f70e2e92e194 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b76913550d17516c19536caefbe919f1 = $(`<div id="html_b76913550d17516c19536caefbe919f1" style="width: 100.0%; height: 100.0%;">         <b>Mandatory value-added hub</b><br>         <i>Arts</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-08 02:55<br>         Price: $97.43         </div>`)[0];
+                popup_2b3894990bb8fde300b4f70e2e92e194.setContent(html_b76913550d17516c19536caefbe919f1);
+            
+        
+
+        marker_fb310bda82570dd830062eacce6547a1.bindPopup(popup_2b3894990bb8fde300b4f70e2e92e194)
+        ;
+
+        
+    
+    
+            marker_fb310bda82570dd830062eacce6547a1.bindTooltip(
+                `<div>
+                     Mandatory value-added hub
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb310bda82570dd830062eacce6547a1.setIcon(icon_46db6171091d9069c2c1a814891e3956);
+            
+    
+            var marker_dce3adabe6f89490953f28a2ff3c0ad4 = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_1e466c23787e110ccb832668b723995f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2affc3b7d601126950d4b361e325bfe7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7fb1ac1ef4b04beea232bf4c683579db = $(`<div id="html_7fb1ac1ef4b04beea232bf4c683579db" style="width: 100.0%; height: 100.0%;">         <b>Organic mission-critical approach</b><br>         <i>Food & Drink</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-21 09:43<br>         Price: $20.32         </div>`)[0];
+                popup_2affc3b7d601126950d4b361e325bfe7.setContent(html_7fb1ac1ef4b04beea232bf4c683579db);
+            
+        
+
+        marker_dce3adabe6f89490953f28a2ff3c0ad4.bindPopup(popup_2affc3b7d601126950d4b361e325bfe7)
+        ;
+
+        
+    
+    
+            marker_dce3adabe6f89490953f28a2ff3c0ad4.bindTooltip(
+                `<div>
+                     Organic mission-critical approach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dce3adabe6f89490953f28a2ff3c0ad4.setIcon(icon_1e466c23787e110ccb832668b723995f);
+            
+    
+            var marker_a165399c85c480a8e6395aba3abf095b = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_2e6929030ff2aea85d109f5a92ec5519 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea277a0a2e24265f35e47884d6d34d7e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_462597a018023d4eba2a18677241ad8b = $(`<div id="html_462597a018023d4eba2a18677241ad8b" style="width: 100.0%; height: 100.0%;">         <b>Fundamental multi-tasking frame</b><br>         <i>Sports</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-26 11:27<br>         Price: $116.14         </div>`)[0];
+                popup_ea277a0a2e24265f35e47884d6d34d7e.setContent(html_462597a018023d4eba2a18677241ad8b);
+            
+        
+
+        marker_a165399c85c480a8e6395aba3abf095b.bindPopup(popup_ea277a0a2e24265f35e47884d6d34d7e)
+        ;
+
+        
+    
+    
+            marker_a165399c85c480a8e6395aba3abf095b.bindTooltip(
+                `<div>
+                     Fundamental multi-tasking frame
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a165399c85c480a8e6395aba3abf095b.setIcon(icon_2e6929030ff2aea85d109f5a92ec5519);
+            
+    
+            var marker_2ad7d42ee1539dc94532155575c8dc6d = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_72ccaa0ebb5418e29f8782535cb526dd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a023026950b456278ceebd3b579c5164 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6fbb5036bee6dc30d5c315472aaecef1 = $(`<div id="html_6fbb5036bee6dc30d5c315472aaecef1" style="width: 100.0%; height: 100.0%;">         <b>Devolved context-sensitive task-force</b><br>         <i>Arts</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-09 19:38<br>         Price: $146.76         </div>`)[0];
+                popup_a023026950b456278ceebd3b579c5164.setContent(html_6fbb5036bee6dc30d5c315472aaecef1);
+            
+        
+
+        marker_2ad7d42ee1539dc94532155575c8dc6d.bindPopup(popup_a023026950b456278ceebd3b579c5164)
+        ;
+
+        
+    
+    
+            marker_2ad7d42ee1539dc94532155575c8dc6d.bindTooltip(
+                `<div>
+                     Devolved context-sensitive task-force
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2ad7d42ee1539dc94532155575c8dc6d.setIcon(icon_72ccaa0ebb5418e29f8782535cb526dd);
+            
+    
+            var marker_937caa97355a3529e9eaa94b47890f3f = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_8762a798751e29ef38cba91d9e05e0ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb296a663f7ee21a02a63938bbefda30 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bd73c22962c9b8ae2d464d568358061e = $(`<div id="html_bd73c22962c9b8ae2d464d568358061e" style="width: 100.0%; height: 100.0%;">         <b>Pre-emptive neutral ability</b><br>         <i>Sports</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-13 05:57<br>         Price: $49.03         </div>`)[0];
+                popup_bb296a663f7ee21a02a63938bbefda30.setContent(html_bd73c22962c9b8ae2d464d568358061e);
+            
+        
+
+        marker_937caa97355a3529e9eaa94b47890f3f.bindPopup(popup_bb296a663f7ee21a02a63938bbefda30)
+        ;
+
+        
+    
+    
+            marker_937caa97355a3529e9eaa94b47890f3f.bindTooltip(
+                `<div>
+                     Pre-emptive neutral ability
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_937caa97355a3529e9eaa94b47890f3f.setIcon(icon_8762a798751e29ef38cba91d9e05e0ab);
+            
+    
+            var marker_96a7c7a56165dfd86a5e3f7ba601a4cc = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_1cd6ee8aac0e33827c328b350a3b4efd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e21bc6fe27b73239db60b04313e457dd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_18be1decf6d552159363252875ecfd65 = $(`<div id="html_18be1decf6d552159363252875ecfd65" style="width: 100.0%; height: 100.0%;">         <b>Decentralized didactic Local Area Network</b><br>         <i>Workshops</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-09 17:36<br>         Price: $121.05         </div>`)[0];
+                popup_e21bc6fe27b73239db60b04313e457dd.setContent(html_18be1decf6d552159363252875ecfd65);
+            
+        
+
+        marker_96a7c7a56165dfd86a5e3f7ba601a4cc.bindPopup(popup_e21bc6fe27b73239db60b04313e457dd)
+        ;
+
+        
+    
+    
+            marker_96a7c7a56165dfd86a5e3f7ba601a4cc.bindTooltip(
+                `<div>
+                     Decentralized didactic Local Area Network
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_96a7c7a56165dfd86a5e3f7ba601a4cc.setIcon(icon_1cd6ee8aac0e33827c328b350a3b4efd);
+            
+    
+            var marker_1253efccc48af29c80301264b545c44e = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_5af77f37838c97d3087ade8a87774147 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_37727cd898118eb22a870607b8d055a3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_502be35d6a159c900e507dbaae72516b = $(`<div id="html_502be35d6a159c900e507dbaae72516b" style="width: 100.0%; height: 100.0%;">         <b>Reverse-engineered intermediate monitoring</b><br>         <i>Technology</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-12 22:55<br>         Price: $182.5         </div>`)[0];
+                popup_37727cd898118eb22a870607b8d055a3.setContent(html_502be35d6a159c900e507dbaae72516b);
+            
+        
+
+        marker_1253efccc48af29c80301264b545c44e.bindPopup(popup_37727cd898118eb22a870607b8d055a3)
+        ;
+
+        
+    
+    
+            marker_1253efccc48af29c80301264b545c44e.bindTooltip(
+                `<div>
+                     Reverse-engineered intermediate monitoring
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1253efccc48af29c80301264b545c44e.setIcon(icon_5af77f37838c97d3087ade8a87774147);
+            
+    
+            var marker_56218196970e4f5a7a8312bf8e672dd6 = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_04d2870e3220a8fffa62af6c01fac999 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54575054f1fc93ba9afead3fce041503 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_16a74a1c9da1fcaee3064322e0a204d6 = $(`<div id="html_16a74a1c9da1fcaee3064322e0a204d6" style="width: 100.0%; height: 100.0%;">         <b>Stand-alone even-keeled core</b><br>         <i>Networking</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-20 17:33<br>         Price: $192.65         </div>`)[0];
+                popup_54575054f1fc93ba9afead3fce041503.setContent(html_16a74a1c9da1fcaee3064322e0a204d6);
+            
+        
+
+        marker_56218196970e4f5a7a8312bf8e672dd6.bindPopup(popup_54575054f1fc93ba9afead3fce041503)
+        ;
+
+        
+    
+    
+            marker_56218196970e4f5a7a8312bf8e672dd6.bindTooltip(
+                `<div>
+                     Stand-alone even-keeled core
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_56218196970e4f5a7a8312bf8e672dd6.setIcon(icon_04d2870e3220a8fffa62af6c01fac999);
+            
+    
+            var marker_e3d3d493de3ea2905f8329c10e9b8a0a = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_5f5448679fe46aac0680aaebdb9ca0fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d1643dacef9daa199926392d7f2c63e6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_821d777db75b29c2320014442d30f249 = $(`<div id="html_821d777db75b29c2320014442d30f249" style="width: 100.0%; height: 100.0%;">         <b>Profit-focused national flexibility</b><br>         <i>Sports</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-22 03:57<br>         Price: $189.48         </div>`)[0];
+                popup_d1643dacef9daa199926392d7f2c63e6.setContent(html_821d777db75b29c2320014442d30f249);
+            
+        
+
+        marker_e3d3d493de3ea2905f8329c10e9b8a0a.bindPopup(popup_d1643dacef9daa199926392d7f2c63e6)
+        ;
+
+        
+    
+    
+            marker_e3d3d493de3ea2905f8329c10e9b8a0a.bindTooltip(
+                `<div>
+                     Profit-focused national flexibility
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e3d3d493de3ea2905f8329c10e9b8a0a.setIcon(icon_5f5448679fe46aac0680aaebdb9ca0fc);
+            
+    
+            var marker_34383ce627c909823907eee17115e856 = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_7f26b94d23257222f911c225ef510873 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1b96e793fffccdc55a1c9df3b4639e7e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_53bcdc9922ba21fdfddc3b6f5c1d71a3 = $(`<div id="html_53bcdc9922ba21fdfddc3b6f5c1d71a3" style="width: 100.0%; height: 100.0%;">         <b>Decentralized system-worthy middleware</b><br>         <i>Food & Drink</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-16 17:32<br>         Price: $176.3         </div>`)[0];
+                popup_1b96e793fffccdc55a1c9df3b4639e7e.setContent(html_53bcdc9922ba21fdfddc3b6f5c1d71a3);
+            
+        
+
+        marker_34383ce627c909823907eee17115e856.bindPopup(popup_1b96e793fffccdc55a1c9df3b4639e7e)
+        ;
+
+        
+    
+    
+            marker_34383ce627c909823907eee17115e856.bindTooltip(
+                `<div>
+                     Decentralized system-worthy middleware
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_34383ce627c909823907eee17115e856.setIcon(icon_7f26b94d23257222f911c225ef510873);
+            
+    
+            var marker_072406a7b321bf6411aa40914d596c5d = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_d629cdd5fbb6f81d815f477d19049d43 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ca00bf10162364fdff8cdaa2069592e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_de32fcc177adb6eb52ce183e8a3fce69 = $(`<div id="html_de32fcc177adb6eb52ce183e8a3fce69" style="width: 100.0%; height: 100.0%;">         <b>Networked incremental neural-net</b><br>         <i>Music</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-13 23:53<br>         Price: $194.25         </div>`)[0];
+                popup_1ca00bf10162364fdff8cdaa2069592e.setContent(html_de32fcc177adb6eb52ce183e8a3fce69);
+            
+        
+
+        marker_072406a7b321bf6411aa40914d596c5d.bindPopup(popup_1ca00bf10162364fdff8cdaa2069592e)
+        ;
+
+        
+    
+    
+            marker_072406a7b321bf6411aa40914d596c5d.bindTooltip(
+                `<div>
+                     Networked incremental neural-net
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_072406a7b321bf6411aa40914d596c5d.setIcon(icon_d629cdd5fbb6f81d815f477d19049d43);
+            
+    
+            var marker_d0a200f19e7a0a09d25f1ca3ffbaa2f5 = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_7881fc757a1545ba4119a621ed59e08a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ced3e72d29a10c38cd01838cb5cf77c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_80f9cf876c28c89a98ca5913f10e4709 = $(`<div id="html_80f9cf876c28c89a98ca5913f10e4709" style="width: 100.0%; height: 100.0%;">         <b>Automated encompassing interface</b><br>         <i>Technology</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-11 17:55<br>         Price: $82.81         </div>`)[0];
+                popup_7ced3e72d29a10c38cd01838cb5cf77c.setContent(html_80f9cf876c28c89a98ca5913f10e4709);
+            
+        
+
+        marker_d0a200f19e7a0a09d25f1ca3ffbaa2f5.bindPopup(popup_7ced3e72d29a10c38cd01838cb5cf77c)
+        ;
+
+        
+    
+    
+            marker_d0a200f19e7a0a09d25f1ca3ffbaa2f5.bindTooltip(
+                `<div>
+                     Automated encompassing interface
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d0a200f19e7a0a09d25f1ca3ffbaa2f5.setIcon(icon_7881fc757a1545ba4119a621ed59e08a);
+            
+    
+            var marker_473c5d9d235622283019bbcf20d55839 = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_6a5e62808442d99cb41dfa7afa61feed = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6656172990c4ea3c2469f19bc92e58ff = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3f9fb40b91ea46064ae4f096742cd14d = $(`<div id="html_3f9fb40b91ea46064ae4f096742cd14d" style="width: 100.0%; height: 100.0%;">         <b>Cross-group global synergy</b><br>         <i>Arts</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-06 20:51<br>         Price: $26.58         </div>`)[0];
+                popup_6656172990c4ea3c2469f19bc92e58ff.setContent(html_3f9fb40b91ea46064ae4f096742cd14d);
+            
+        
+
+        marker_473c5d9d235622283019bbcf20d55839.bindPopup(popup_6656172990c4ea3c2469f19bc92e58ff)
+        ;
+
+        
+    
+    
+            marker_473c5d9d235622283019bbcf20d55839.bindTooltip(
+                `<div>
+                     Cross-group global synergy
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_473c5d9d235622283019bbcf20d55839.setIcon(icon_6a5e62808442d99cb41dfa7afa61feed);
+            
+    
+            var marker_7756f94948d6386f61b15b41091e37be = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_983981a56daf8413e3924646198e6d20 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08670e9d0caeed42df2d54dfe2941196 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_644e7d4e1dcc9ab264922452bd2a253d = $(`<div id="html_644e7d4e1dcc9ab264922452bd2a253d" style="width: 100.0%; height: 100.0%;">         <b>Intuitive discrete approach</b><br>         <i>Food & Drink</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-30 22:28<br>         Price: $120.06         </div>`)[0];
+                popup_08670e9d0caeed42df2d54dfe2941196.setContent(html_644e7d4e1dcc9ab264922452bd2a253d);
+            
+        
+
+        marker_7756f94948d6386f61b15b41091e37be.bindPopup(popup_08670e9d0caeed42df2d54dfe2941196)
+        ;
+
+        
+    
+    
+            marker_7756f94948d6386f61b15b41091e37be.bindTooltip(
+                `<div>
+                     Intuitive discrete approach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7756f94948d6386f61b15b41091e37be.setIcon(icon_983981a56daf8413e3924646198e6d20);
+            
+    
+            var marker_231466645d0753236013d4ec6488ac49 = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_085a5741b96b0c173634f2a1855ce6a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_48f6e599ac044fcf3d0dd1e42c048ac2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e76a5ff19d45b13249ca890d39aef08a = $(`<div id="html_e76a5ff19d45b13249ca890d39aef08a" style="width: 100.0%; height: 100.0%;">         <b>Vision-oriented optimizing Internet solution</b><br>         <i>Arts</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-31 03:59<br>         Price: $136.64         </div>`)[0];
+                popup_48f6e599ac044fcf3d0dd1e42c048ac2.setContent(html_e76a5ff19d45b13249ca890d39aef08a);
+            
+        
+
+        marker_231466645d0753236013d4ec6488ac49.bindPopup(popup_48f6e599ac044fcf3d0dd1e42c048ac2)
+        ;
+
+        
+    
+    
+            marker_231466645d0753236013d4ec6488ac49.bindTooltip(
+                `<div>
+                     Vision-oriented optimizing Internet solution
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_231466645d0753236013d4ec6488ac49.setIcon(icon_085a5741b96b0c173634f2a1855ce6a5);
+            
+    
+            var marker_9dbf4158ac917858e0006f8499aef9fa = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_c2924e30065413546b003520e90845b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4ac5439429ed325228ccba6a55878c8a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8b3454f0ce475d328eaaba0d1b7f82c1 = $(`<div id="html_8b3454f0ce475d328eaaba0d1b7f82c1" style="width: 100.0%; height: 100.0%;">         <b>Managed reciprocal collaboration</b><br>         <i>Technology</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-06 01:08<br>         Price: $104.78         </div>`)[0];
+                popup_4ac5439429ed325228ccba6a55878c8a.setContent(html_8b3454f0ce475d328eaaba0d1b7f82c1);
+            
+        
+
+        marker_9dbf4158ac917858e0006f8499aef9fa.bindPopup(popup_4ac5439429ed325228ccba6a55878c8a)
+        ;
+
+        
+    
+    
+            marker_9dbf4158ac917858e0006f8499aef9fa.bindTooltip(
+                `<div>
+                     Managed reciprocal collaboration
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9dbf4158ac917858e0006f8499aef9fa.setIcon(icon_c2924e30065413546b003520e90845b0);
+            
+    
+            var marker_0cb4b625f9d530e1a9636cadb2ac6a33 = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_c03c1013ab557236afa7a7b225faf36b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7eecdac65a10dd107d000f2fdda3c548 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_496b055de932e95698d722c2c1170f0f = $(`<div id="html_496b055de932e95698d722c2c1170f0f" style="width: 100.0%; height: 100.0%;">         <b>Visionary systemic archive</b><br>         <i>Arts</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-25 04:39<br>         Price: $124.41         </div>`)[0];
+                popup_7eecdac65a10dd107d000f2fdda3c548.setContent(html_496b055de932e95698d722c2c1170f0f);
+            
+        
+
+        marker_0cb4b625f9d530e1a9636cadb2ac6a33.bindPopup(popup_7eecdac65a10dd107d000f2fdda3c548)
+        ;
+
+        
+    
+    
+            marker_0cb4b625f9d530e1a9636cadb2ac6a33.bindTooltip(
+                `<div>
+                     Visionary systemic archive
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0cb4b625f9d530e1a9636cadb2ac6a33.setIcon(icon_c03c1013ab557236afa7a7b225faf36b);
+            
+    
+            var marker_f39c179b744e223417a98b29d69a5e3d = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_6bf3481a5c56d7b8ac8a3e711c556527 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_db6cccb3f3605502b4d52d8954dc5e59 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_33dc44e8a66aad3c904e98c4a83e21c1 = $(`<div id="html_33dc44e8a66aad3c904e98c4a83e21c1" style="width: 100.0%; height: 100.0%;">         <b>Up-sized responsive benchmark</b><br>         <i>Entertainment</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-22 22:49<br>         Price: $83.74         </div>`)[0];
+                popup_db6cccb3f3605502b4d52d8954dc5e59.setContent(html_33dc44e8a66aad3c904e98c4a83e21c1);
+            
+        
+
+        marker_f39c179b744e223417a98b29d69a5e3d.bindPopup(popup_db6cccb3f3605502b4d52d8954dc5e59)
+        ;
+
+        
+    
+    
+            marker_f39c179b744e223417a98b29d69a5e3d.bindTooltip(
+                `<div>
+                     Up-sized responsive benchmark
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f39c179b744e223417a98b29d69a5e3d.setIcon(icon_6bf3481a5c56d7b8ac8a3e711c556527);
+            
+    
+            var marker_f7fe6faa9c7fdf7bc2b12193253099e6 = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_1b7c7b797a785a797585010297274791 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_83935242bf62d6283645ec4d34adbd3f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d3066f5c6e167c0cb20ad3dea700a725 = $(`<div id="html_d3066f5c6e167c0cb20ad3dea700a725" style="width: 100.0%; height: 100.0%;">         <b>Intuitive next generation strategy</b><br>         <i>Arts</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-26 00:21<br>         Price: $133.25         </div>`)[0];
+                popup_83935242bf62d6283645ec4d34adbd3f.setContent(html_d3066f5c6e167c0cb20ad3dea700a725);
+            
+        
+
+        marker_f7fe6faa9c7fdf7bc2b12193253099e6.bindPopup(popup_83935242bf62d6283645ec4d34adbd3f)
+        ;
+
+        
+    
+    
+            marker_f7fe6faa9c7fdf7bc2b12193253099e6.bindTooltip(
+                `<div>
+                     Intuitive next generation strategy
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f7fe6faa9c7fdf7bc2b12193253099e6.setIcon(icon_1b7c7b797a785a797585010297274791);
+            
+    
+            var marker_43014cb02685eae3fc795331c8b199e7 = L.marker(
+                [-54.59758, 144.604709],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_60834be8f99d795eddc50700c923fb85 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dae97e2720933e4aaaff0049c8205d7b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ae33a3f3e775265b339591e511ab0f2b = $(`<div id="html_ae33a3f3e775265b339591e511ab0f2b" style="width: 100.0%; height: 100.0%;">         <b>Robust even-keeled approach</b><br>         <i>Music</i><br>         Venue: Farmer-Tucker<br>         Time: 2026-01-10 06:49<br>         Price: $117.28         </div>`)[0];
+                popup_dae97e2720933e4aaaff0049c8205d7b.setContent(html_ae33a3f3e775265b339591e511ab0f2b);
+            
+        
+
+        marker_43014cb02685eae3fc795331c8b199e7.bindPopup(popup_dae97e2720933e4aaaff0049c8205d7b)
+        ;
+
+        
+    
+    
+            marker_43014cb02685eae3fc795331c8b199e7.bindTooltip(
+                `<div>
+                     Robust even-keeled approach
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_43014cb02685eae3fc795331c8b199e7.setIcon(icon_60834be8f99d795eddc50700c923fb85);
+            
+    
+            var marker_cf558281eac7fa003be17cb6b199888a = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_ddec6068fcce779bced10c4dd8eef42d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_340e264c1b7f6a940c24126c955e1e4c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b8d13352c6cc0c5177205ac003649950 = $(`<div id="html_b8d13352c6cc0c5177205ac003649950" style="width: 100.0%; height: 100.0%;">         <b>Organized secondary policy</b><br>         <i>Entertainment</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-15 04:13<br>         Price: $50.77         </div>`)[0];
+                popup_340e264c1b7f6a940c24126c955e1e4c.setContent(html_b8d13352c6cc0c5177205ac003649950);
+            
+        
+
+        marker_cf558281eac7fa003be17cb6b199888a.bindPopup(popup_340e264c1b7f6a940c24126c955e1e4c)
+        ;
+
+        
+    
+    
+            marker_cf558281eac7fa003be17cb6b199888a.bindTooltip(
+                `<div>
+                     Organized secondary policy
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cf558281eac7fa003be17cb6b199888a.setIcon(icon_ddec6068fcce779bced10c4dd8eef42d);
+            
+    
+            var marker_63c30f66840252386635c5cc385e45bd = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_2556b77f0f4f227a42099fa75f6b636e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a90bc535c56d6a4884c92122f2895810 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6b23e0fe5dfb1c8ac62bee6c1a8dd22c = $(`<div id="html_6b23e0fe5dfb1c8ac62bee6c1a8dd22c" style="width: 100.0%; height: 100.0%;">         <b>Down-sized bi-directional model</b><br>         <i>Music</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-28 17:31<br>         Price: $3.88         </div>`)[0];
+                popup_a90bc535c56d6a4884c92122f2895810.setContent(html_6b23e0fe5dfb1c8ac62bee6c1a8dd22c);
+            
+        
+
+        marker_63c30f66840252386635c5cc385e45bd.bindPopup(popup_a90bc535c56d6a4884c92122f2895810)
+        ;
+
+        
+    
+    
+            marker_63c30f66840252386635c5cc385e45bd.bindTooltip(
+                `<div>
+                     Down-sized bi-directional model
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_63c30f66840252386635c5cc385e45bd.setIcon(icon_2556b77f0f4f227a42099fa75f6b636e);
+            
+    
+            var marker_8be04705c9c4735b500f8110ad0329b5 = L.marker(
+                [-74.6910285, 170.066778],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_ad5eb6613fb933de39a5430b7c7e1096 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18c177dd731130fffc9ea76dd3b61907 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_649f71a4229be70f8f9f196003d66840 = $(`<div id="html_649f71a4229be70f8f9f196003d66840" style="width: 100.0%; height: 100.0%;">         <b>Grass-roots hybrid leverage</b><br>         <i>Arts</i><br>         Venue: Warren-Rubio<br>         Time: 2026-01-16 10:24<br>         Price: $160.35         </div>`)[0];
+                popup_18c177dd731130fffc9ea76dd3b61907.setContent(html_649f71a4229be70f8f9f196003d66840);
+            
+        
+
+        marker_8be04705c9c4735b500f8110ad0329b5.bindPopup(popup_18c177dd731130fffc9ea76dd3b61907)
+        ;
+
+        
+    
+    
+            marker_8be04705c9c4735b500f8110ad0329b5.bindTooltip(
+                `<div>
+                     Grass-roots hybrid leverage
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8be04705c9c4735b500f8110ad0329b5.setIcon(icon_ad5eb6613fb933de39a5430b7c7e1096);
+            
+    
+            var marker_d698fdb5a0020a4bc57b2443882aa2b5 = L.marker(
+                [-57.2401995, -164.041074],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_281285835d26121aaaf2555e6c312fc9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3fc3b5a80603073f88fa5e7002230c56 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e725971fe26b5c8e9b61c8b36d0b0125 = $(`<div id="html_e725971fe26b5c8e9b61c8b36d0b0125" style="width: 100.0%; height: 100.0%;">         <b>Virtual attitude-oriented pricing structure</b><br>         <i>Food & Drink</i><br>         Venue: Reynolds and Sons<br>         Time: 2026-01-07 06:34<br>         Price: $173.02         </div>`)[0];
+                popup_3fc3b5a80603073f88fa5e7002230c56.setContent(html_e725971fe26b5c8e9b61c8b36d0b0125);
+            
+        
+
+        marker_d698fdb5a0020a4bc57b2443882aa2b5.bindPopup(popup_3fc3b5a80603073f88fa5e7002230c56)
+        ;
+
+        
+    
+    
+            marker_d698fdb5a0020a4bc57b2443882aa2b5.bindTooltip(
+                `<div>
+                     Virtual attitude-oriented pricing structure
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d698fdb5a0020a4bc57b2443882aa2b5.setIcon(icon_281285835d26121aaaf2555e6c312fc9);
+            
+    
+            var marker_ad9f097a5202de6599c712ee37beb017 = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_e1123009c7d8b0cdd030d5096da0b343 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb916db75bc8402f42a17e893188c53c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3dd767a0ce2866786dcf0162bb15378f = $(`<div id="html_3dd767a0ce2866786dcf0162bb15378f" style="width: 100.0%; height: 100.0%;">         <b>Customer-focused asynchronous database</b><br>         <i>Arts</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-05 17:59<br>         Price: $114.54         </div>`)[0];
+                popup_bb916db75bc8402f42a17e893188c53c.setContent(html_3dd767a0ce2866786dcf0162bb15378f);
+            
+        
+
+        marker_ad9f097a5202de6599c712ee37beb017.bindPopup(popup_bb916db75bc8402f42a17e893188c53c)
+        ;
+
+        
+    
+    
+            marker_ad9f097a5202de6599c712ee37beb017.bindTooltip(
+                `<div>
+                     Customer-focused asynchronous database
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad9f097a5202de6599c712ee37beb017.setIcon(icon_e1123009c7d8b0cdd030d5096da0b343);
+            
+    
+            var marker_e18b4c53f66cb18a552f3d8f024f164f = L.marker(
+                [-30.561762, -177.925217],
+                {
+}
+            ).addTo(marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13);
+        
+    
+            var icon_d6e0722c23689cd87b4862a292980416 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ed8a869d77dd16b7381de452207bf16d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e15d17c21feacb14dcb7a8cab38550da = $(`<div id="html_e15d17c21feacb14dcb7a8cab38550da" style="width: 100.0%; height: 100.0%;">         <b>Pre-emptive hybrid flexibility</b><br>         <i>Music</i><br>         Venue: Murray-Harrison<br>         Time: 2026-01-16 04:58<br>         Price: $178.28         </div>`)[0];
+                popup_ed8a869d77dd16b7381de452207bf16d.setContent(html_e15d17c21feacb14dcb7a8cab38550da);
+            
+        
+
+        marker_e18b4c53f66cb18a552f3d8f024f164f.bindPopup(popup_ed8a869d77dd16b7381de452207bf16d)
+        ;
+
+        
+    
+    
+            marker_e18b4c53f66cb18a552f3d8f024f164f.bindTooltip(
+                `<div>
+                     Pre-emptive hybrid flexibility
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e18b4c53f66cb18a552f3d8f024f164f.setIcon(icon_d6e0722c23689cd87b4862a292980416);
+            
+    
+            marker_cluster_f82e9ffc6e0e2775e4c07b7463b85c13.addTo(map_7b963d56f82de3bd4bb694dff7439ff6);
+        
+</script>
+</html>
