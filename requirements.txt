@@ -9,3 +9,4 @@ googlemaps
 pytest
 sqlalchemy
 faker
+streamlit-folium
