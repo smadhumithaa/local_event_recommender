@@ -1,0 +1,26 @@
+{
+  "_id": {
+    "$oid": "6964e6c23c242daafa8121d4"
+  },
+  "email": "kanishkamcse2023@ksrce.ac.in",
+  "hashed_password": "$2b$12$79hbQFIuT/itpIpIi/18ZOwrpN3O3N0J9Xom3sYF2IreFUQNc3zZq",
+  "name": "Kanishka",
+  "mobile": "",
+  "role": "user",
+  "location": "Bangalore",
+  "interests": []
+}
+
+{
+  "_id": {
+    "$oid": "6960cdb439dfbf2199101cba"
+  },
+  "email": "keerthanacse2023@ksrce.ac.in",
+  "hashed_password": "$2b$12$xV9n4DHfssYzP1nfVc0LTe5t77.8w43nsCufpE09ZOEiojBmQbiMC",
+  "mobile": "",
+  "role": "organizer",
+  "location": "Bangalore",
+  "interests": [],
+  "name": "Keerthana"
+}
+

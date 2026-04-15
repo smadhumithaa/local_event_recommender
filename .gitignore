@@ -1,13 +1,13 @@
-# Byte-compiled / optimized / DLL files
+# ============================================================
+# Python
+# ============================================================
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
+.Python
 
 # Distribution / packaging
-.Python
 build/
 develop-eggs/
 dist/
@@ -30,15 +30,90 @@ MANIFEST
 venv/
 env/
 ENV/
-.env
 .venv
 
-# VS Code
-.vscode/
-
-# Environment variables
+# ============================================================
+# Environment / Secrets
+# ============================================================
 .env
+*.env
+backend/.env
 
+# ============================================================
+# Testing / Coverage
+# ============================================================
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+*.log
+
+# ============================================================
+# IDEs
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================================================
 # Database
+# ============================================================
 *.sqlite3
 *.db
+
+# ============================================================
+# Node / Frontend
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+dist/
+.cache/
+
+# ============================================================
+# Documentation & Office Files (not to be pushed)
+# ============================================================
+# Folders
+docs/
+documentation/
+doc/
+
+# PDF files
+*.pdf
+
+# Microsoft Word / PowerPoint / Excel
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# Markdown docs that are drafts/prompts
+document_prompt.md
+
+# ============================================================
+# Archives / Large files
+# ============================================================
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# ============================================================
+# OS-generated files
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Misc
+# ============================================================
+*.bak
+*.tmp
+nearby_events_map.html

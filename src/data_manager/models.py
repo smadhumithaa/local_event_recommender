@@ -8,8 +8,8 @@ class User(Base):
     __tablename__ = 'users'
     
     id = Column(Integer, primary_key=True)
-    username = Column(String, unique=True, nullable=False)
-    email = Column(String, unique=True, nullable=False)
+    username = Column(String(100), unique=True, nullable=False)
+    email = Column(String(255), unique=True, nullable=False)
     created_at = Column(DateTime, default=datetime.utcnow)
     
     preferences = relationship("UserPreference", back_populates="user")
@@ -21,7 +21,7 @@ class Category(Base):
     __tablename__ = 'categories'
     
     id = Column(Integer, primary_key=True)
-    name = Column(String, unique=True, nullable=False)
+    name = Column(String(100), unique=True, nullable=False)
     
     events = relationship("Event", back_populates="category")
     preferences = relationship("UserPreference", back_populates="category")
@@ -30,8 +30,8 @@ class Venue(Base):
     __tablename__ = 'venues'
     
     id = Column(Integer, primary_key=True)
-    name = Column(String, nullable=False)
-    address = Column(String, nullable=False)
+    name = Column(String(255), nullable=False)
+    address = Column(String(500), nullable=False)
     latitude = Column(Float, nullable=False)
     longitude = Column(Float, nullable=False)
     capacity = Column(Integer)
@@ -43,13 +43,13 @@ class Event(Base):
     __tablename__ = 'events'
     
     id = Column(Integer, primary_key=True)
-    title = Column(String, nullable=False)
+    title = Column(String(255), nullable=False)
     description = Column(Text)
     start_time = Column(DateTime, nullable=False)
     end_time = Column(DateTime, nullable=False)
-    location = Column(String) # redundant if we have venue, but good for display
+    location = Column(String(500)) # redundant if we have venue, but good for display
     price = Column(Float, default=0.0)
-    organizer = Column(String)
+    organizer = Column(String(255))
     
     venue_id = Column(Integer, ForeignKey('venues.id'))
     category_id = Column(Integer, ForeignKey('categories.id'))
@@ -74,7 +74,7 @@ class UserHistory(Base):
     id = Column(Integer, primary_key=True)
     user_id = Column(Integer, ForeignKey('users.id'))
     event_id = Column(Integer, ForeignKey('events.id'))
-    interaction_type = Column(String) # 'viewed', 'attended'
+    interaction_type = Column(String(50)) # 'viewed', 'attended'
     timestamp = Column(DateTime, default=datetime.utcnow)
     
     user = relationship("User", back_populates="history")

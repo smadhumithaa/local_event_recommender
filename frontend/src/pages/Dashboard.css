@@ -1,0 +1,239 @@
+.dashboard-container {
+    min-height: calc(100vh - 70px);
+    background-color: var(--bms-bg-primary);
+    padding: 2rem 1.5rem;
+}
+
+.dashboard-header {
+    max-width: 1400px;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, var(--bms-red) 0%, var(--bms-pink) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.dashboard-subtitle {
+    color: var(--bms-text-secondary);
+    font-size: 1.1rem;
+}
+
+/* Sort Controls */
+.sort-controls {
+    max-width: 1400px;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.sort-label {
+    color: var(--bms-text-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.sort-btn {
+    padding: 0.625rem 1.25rem;
+    background-color: var(--bms-bg-secondary);
+    border: 1px solid var(--bms-border);
+    border-radius: 0.5rem;
+    color: var(--bms-text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sort-btn:hover {
+    border-color: var(--bms-red);
+    background-color: rgba(248, 68, 100, 0.05);
+}
+
+.sort-btn.active {
+    background: linear-gradient(135deg, var(--bms-red) 0%, var(--bms-pink) 100%);
+    border-color: var(--bms-red);
+    color: white;
+    font-weight: 600;
+}
+
+/* Results Count */
+.results-count {
+    max-width: 1400px;
+    margin: 0 auto 1.5rem;
+    color: var(--bms-text-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Events Grid */
+.events-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    animation: fadeIn 0.6s ease-out;
+}
+
+/* Loading State */
+.loading-container {
+    max-width: 600px;
+    margin: 4rem auto;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.loading-container .spinner {
+    margin: 0 auto 1.5rem;
+}
+
+.loading-container p {
+    color: var(--bms-text-secondary);
+    font-size: 1.1rem;
+}
+
+/* Error State */
+.error-container {
+    max-width: 600px;
+    margin: 4rem auto;
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: var(--bms-bg-secondary);
+    border: 1px solid var(--bms-error);
+    border-radius: 1rem;
+}
+
+.error-container p {
+    color: var(--bms-error);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.error-container .btn-primary {
+    width: auto;
+    padding: 0.875rem 2rem;
+}
+
+/* Empty State */
+.empty-state {
+    max-width: 600px;
+    margin: 4rem auto;
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: var(--bms-bg-secondary);
+    border: 1px solid var(--bms-border);
+    border-radius: 1rem;
+    animation: fadeIn 0.6s ease-out;
+}
+
+.empty-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.empty-state h2 {
+    color: var(--bms-text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+    color: var(--bms-text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.empty-hint {
+    color: var(--bms-text-muted);
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .events-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 1.5rem 1rem;
+    }
+
+    .dashboard-header {
+        margin-bottom: 2rem;
+    }
+
+    .dashboard-header h1 {
+        font-size: 2rem;
+    }
+
+    .dashboard-subtitle {
+        font-size: 1rem;
+    }
+
+    .sort-controls {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .sort-label {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .loading-container,
+    .error-container,
+    .empty-state {
+        padding: 3rem 1.5rem;
+    }
+
+    .empty-icon {
+        font-size: 3rem;
+    }
+}
+
+/* Section Styling */
+.section-container {
+    max-width: 1400px;
+    margin: 0 auto 3rem;
+}
+
+.section-header {
+    max-width: 1400px;
+    margin: 0 auto 2rem;
+    text-align: left;
+}
+
+.section-header h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    color: var(--bms-text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.section-header p {
+    color: var(--bms-text-secondary);
+    font-size: 1rem;
+}
+
+.section-divider {
+    height: 1px;
+    background-color: var(--bms-border);
+    margin: 3rem auto;
+    max-width: 1400px;
+}

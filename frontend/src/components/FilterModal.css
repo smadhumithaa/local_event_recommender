@@ -1,0 +1,105 @@
+.filter-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    backdrop-filter: blur(4px);
+    animation: fadeIn 0.3s;
+}
+
+.filter-modal-content {
+    background-color: var(--bms-bg-secondary);
+    border: 1px solid var(--bms-border);
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    max-height: 90vh;
+}
+
+.filter-modal-header {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--bms-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-modal-header h2 {
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: var(--bms-text-secondary);
+    cursor: pointer;
+    padding: 0.25rem;
+}
+
+.close-btn:hover {
+    color: var(--bms-text-primary);
+}
+
+.filter-modal-body {
+    padding: 1.5rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.filter-group label {
+    color: var(--bms-text-secondary);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.filter-group select {
+    background-color: var(--bms-bg-primary);
+    border: 1px solid var(--bms-border);
+    color: var(--bms-text-primary);
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.filter-group select:focus {
+    border-color: var(--bms-red);
+}
+
+.filter-modal-footer {
+    padding: 1.25rem 1.5rem;
+    border-top: 1px solid var(--bms-border);
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+motor
+beanie
+passlib[bcrypt]
+python-multipart
+python-jose[cryptography]
+scikit-learn
+pandas
+numpy
+email-validator
+python-dotenv
+httpx
+python-dateutil
+fuzzywuzzy
+python-Levenshtein

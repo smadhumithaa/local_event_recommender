@@ -1,0 +1,41 @@
+{
+  "_id": {
+    "$oid": "6960e6e5e6f1b0489a2a2619"
+  },
+  "user_id": "6960c062f2ebf6dbcabe2c90",
+  "event_id": "6960e695e6f1b0489a2a2603",
+  "viewed": true,
+  "saved": false,
+  "search_query": null,
+  "timestamp": {
+    "$date": "2026-01-09T11:30:45.642Z"
+  }
+}
+
+{
+  "_id": {
+    "$oid": "6960d1d0f78e243f07f3c218"
+  },
+  "user_id": "6960c062f2ebf6dbcabe2c90",
+  "event_id": "6960d1b8f78e243f07f3c217",
+  "viewed": true,
+  "saved": true,
+  "search_query": null,
+  "timestamp": {
+    "$date": "2026-01-09T12:10:19.002Z"
+  }
+}
+
+{
+  "_id": {
+    "$oid": "69638da2c73ec71a660d8da0"
+  },
+  "user_id": "6960c062f2ebf6dbcabe2c90",
+  "event_id": "696380f0221d124b41fa9331",
+  "viewed": true,
+  "saved": false,
+  "search_query": null,
+  "timestamp": {
+    "$date": "2026-01-11T11:46:42.920Z"
+  }
+}

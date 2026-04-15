@@ -1,0 +1,112 @@
+.interest-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 50%, #1a1a1a 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+.interest-card {
+    background: var(--bms-bg-secondary);
+    border: 1px solid var(--bms-border);
+    padding: 3rem;
+    border-radius: 1rem;
+    max-width: 800px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    animation: fadeIn 0.6s ease-out;
+}
+
+.interest-card h1 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: var(--bms-text-primary);
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.subtitle {
+    color: var(--bms-text-secondary);
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-size: 0.95rem;
+}
+
+.category-section {
+    margin-bottom: 2rem;
+}
+
+.category-section h3 {
+    color: var(--bms-text-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--bms-border);
+}
+
+.chips-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.interest-chip {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--bms-bg-primary);
+    border: 1px solid var(--bms-border);
+    border-radius: 2rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--bms-text-secondary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.interest-chip:hover {
+    border-color: var(--bms-red);
+    background-color: rgba(248, 68, 100, 0.05);
+    transform: translateY(-2px);
+}
+
+.interest-chip.selected {
+    background: linear-gradient(135deg, var(--bms-red) 0%, var(--bms-pink) 100%);
+    border-color: var(--bms-red);
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(248, 68, 100, 0.3);
+}
+
+.interest-chip.selected:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(248, 68, 100, 0.4);
+}
+
+.interest-card .btn-primary {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .interest-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .interest-card h1 {
+        font-size: 1.75rem;
+    }
+
+    .chips-grid {
+        gap: 0.5rem;
+    }
+
+    .interest-chip {
+        padding: 0.625rem 1.25rem;
+        font-size: 0.85rem;
+    }
+}

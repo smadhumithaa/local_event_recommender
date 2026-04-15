@@ -10,3 +10,5 @@ pytest
 sqlalchemy
 faker
 streamlit-folium
+pymysql
+python-dotenv

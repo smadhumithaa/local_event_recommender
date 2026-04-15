@@ -1,0 +1,213 @@
+.profile-container {
+    min-height: calc(100vh - 70px);
+    background-color: var(--bms-bg-primary);
+    padding: 2rem 1.5rem;
+}
+
+.profile-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--bms-bg-secondary);
+    border: 1px solid var(--bms-border);
+    border-radius: 1rem;
+    padding: 3rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.6s ease-out;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.profile-header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--bms-text-primary);
+}
+
+.profile-subtitle {
+    color: var(--bms-text-secondary);
+    font-size: 0.95rem;
+}
+
+.profile-info {
+    background-color: var(--bms-bg-primary);
+    border: 1px solid var(--bms-border);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--bms-border);
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    color: var(--bms-text-secondary);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.info-value {
+    color: var(--bms-text-primary);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.interests-section {
+    margin-bottom: 2rem;
+}
+
+.interests-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--bms-text-primary);
+}
+
+.section-subtitle {
+    color: var(--bms-text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    margin-top: 0;
+}
+
+/* READ ONLY INTERESTS STYLES */
+.section-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--bms-border);
+    padding-bottom: 0.5rem;
+}
+
+.edit-icon-btn {
+    background: none;
+    border: none;
+    color: var(--bms-text-secondary);
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.edit-icon-btn:hover {
+    background-color: var(--bms-bg-primary);
+    color: var(--bms-red);
+}
+
+.read-only-interests {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.interest-display-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.category-label {
+    font-size: 0.95rem;
+    color: var(--bms-text-muted);
+    font-weight: 500;
+}
+
+.interest-values {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.interest-badge {
+    background-color: var(--bms-bg-primary);
+    border: 1px solid var(--bms-border);
+    color: var(--bms-text-primary);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.interest-none {
+    color: var(--bms-text-muted);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.message {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.message.success {
+    background-color: rgba(16, 185, 129, 0.1);
+    border: 1px solid var(--bms-success);
+    color: var(--bms-success);
+}
+
+.message.error {
+    background-color: rgba(239, 68, 68, 0.1);
+    border: 1px solid var(--bms-error);
+    color: var(--bms-error);
+}
+
+.profile-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+}
+
+.profile-actions .btn-primary,
+.profile-actions .btn-secondary {
+    padding: 0.875rem 2rem;
+    width: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .profile-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .profile-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .info-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+
+    .chips-grid {
+        gap: 0.5rem;
+    }
+
+    .interest-chip {
+        padding: 0.625rem 1.25rem;
+        font-size: 0.85rem;
+    }
+
+    .profile-actions {
+        flex-direction: column-reverse;
+    }
+
+    .profile-actions .btn-primary,
+    .profile-actions .btn-secondary {
+        width: 100%;
+    }
+}

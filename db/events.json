@@ -1,0 +1,88 @@
+{
+  "_id": {
+    "$oid": "6960e59d7db3b0e0aeb747d7"
+  },
+  "name": "Architecture & Design Film Festival Mumbai 2026",
+  "description": "STIR brings the Architecture & Design Film Festival (ADFF, New York) to Mumbai from January 9-11, 2026, at National Centre for the Performing Arts, Mumbai. The expansive programme at ADFF:STIR...",
+  "date": {
+    "$date": "2026-01-09T16:55:17.595Z"
+  },
+  "city": "Mumbai",
+  "venue": "National Centre for Performing Arts (NCPA), Mumbai",
+  "language": "English",
+  "genre": "General",
+  "category": "Event",
+  "is_free": false,
+  "price": null,
+  "is_online": false,
+  "organizer_name": "Google Events",
+  "organizer_id": null,
+  "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSooopTvh7nZ0nHAC_EWtL4TeJ_Mz6fNnlHUkFPHcfkgRW9umYOn3d3cjpMkJNR&s=10",
+  "source": "google_events",
+  "external_id": "https://www.stirworld.com/adff-stir-mumbai/2026/docs/docs/ADFF_STIR_Mumbai_Schedule.pdf",
+  "created_at": {
+    "$date": "2026-01-09T11:25:17.595Z"
+  }
+}
+
+
+
+
+
+
+{
+  "_id": {
+    "$oid": "6960e59d7db3b0e0aeb747d8"
+  },
+  "name": "Lucky Ali",
+  "description": "Find tickets for Lucky Ali at DOME, SVP Stadium: Mumbai in Mumbai on 1/11/2026 at 7:00 PM",
+  "date": {
+    "$date": "2026-01-09T16:55:17.595Z"
+  },
+  "city": "Mumbai",
+  "venue": "Dome SVP Stadium",
+  "language": "English",
+  "genre": "General",
+  "category": "Event",
+  "is_free": false,
+  "price": null,
+  "is_online": false,
+  "organizer_name": "Google Events",
+  "organizer_id": null,
+  "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHz01NkoHmiNQUPPl6CKobjyI_TQ4EdTSwMGfRBGVlNaqbrA7iSnxqBYuVxQ&s=10",
+  "source": "google_events",
+  "external_id": "https://open.spotify.com/concert/6Kxz9sWTgDfVoc8LE4o3H4",
+  "created_at": {
+    "$date": "2026-01-09T11:25:17.595Z"
+  }
+}
+
+
+
+
+{
+  "_id": {
+    "$oid": "6960e59e7db3b0e0aeb747df"
+  },
+  "name": "Candlelight: Best Movie Soundtracks at The Royal Opera House",
+  "description": "â­ Candlelight concerts bring the magic of a live, multi-sensory musical experience to awe-inspiring locations like never seen before in Mumbai. Get your tickets now to discover the music of Best...",
+  "date": {
+    "$date": "2026-01-09T16:55:17.595Z"
+  },
+  "city": "Mumbai",
+  "venue": "The Royal Opera House, Mumbai",
+  "language": "English",
+  "genre": "General",
+  "category": "Event",
+  "is_free": false,
+  "price": null,
+  "is_online": false,
+  "organizer_name": "Google Events",
+  "organizer_id": null,
+  "poster_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtI0NPNN55zXmrzW7X59P__nJ2UtVunyxXdtsAVt_amw&s=10",
+  "source": "google_events",
+  "external_id": "https://internationalexhibitions.in/entertainmentevents/candlelight-best-movie-soundtracks-at-the-royal-opera-house-7/",
+  "created_at": {
+    "$date": "2026-01-09T11:25:17.595Z"
+  }
+}

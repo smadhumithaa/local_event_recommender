@@ -1,0 +1,203 @@
+.create-event-container {
+    min-height: calc(100vh - 70px);
+    background-color: var(--bms-bg-primary);
+    padding: 2rem 1.5rem;
+}
+
+.create-event-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--bms-bg-secondary);
+    border: 1px solid var(--bms-border);
+    border-radius: 1rem;
+    padding: 3rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.create-event-card h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--bms-text-primary);
+}
+
+.create-event-subtitle {
+    color: var(--bms-text-secondary);
+    margin-bottom: 2.5rem;
+    font-size: 0.95rem;
+}
+
+.error-msg {
+    background-color: rgba(239, 68, 68, 0.1);
+    border: 1px solid var(--bms-error);
+    color: var(--bms-error);
+    padding: 0.875rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--bms-text-primary);
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    background-color: var(--bms-bg-primary);
+    border: 1px solid var(--bms-border);
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    color: var(--bms-text-primary);
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--bms-red);
+    box-shadow: 0 0 0 3px rgba(248, 68, 100, 0.15);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--bms-text-muted);
+}
+
+/* Form Row */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-row.three-col {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.form-row .form-group {
+    margin-bottom: 0;
+}
+
+/* Checkbox */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    padding: 0.875rem 1rem;
+    background-color: var(--bms-bg-primary);
+    border: 1px solid var(--bms-border);
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.checkbox-label:hover {
+    border-color: var(--bms-red);
+    background-color: rgba(248, 68, 100, 0.05);
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+    cursor: pointer;
+    accent-color: var(--bms-red);
+}
+
+.checkbox-label span {
+    color: var(--bms-text-primary);
+    font-weight: 500;
+}
+
+/* Poster Preview */
+.poster-preview {
+    margin-top: 1rem;
+    border: 1px solid var(--bms-border);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    max-width: 400px;
+}
+
+.poster-preview img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--bms-border);
+}
+
+.form-actions .btn-primary,
+.form-actions .btn-secondary {
+    padding: 0.875rem 2rem;
+    width: auto;
+}
+
+.form-actions .btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .create-event-container {
+        padding: 1.5rem 1rem;
+    }
+
+    .create-event-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .create-event-card h1 {
+        font-size: 1.75rem;
+    }
+
+    .form-row,
+    .form-row.three-col {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .form-row .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-row .form-group:last-child {
+        margin-bottom: 0;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .form-actions .btn-primary,
+    .form-actions .btn-secondary {
+        width: 100%;
+    }
+}
